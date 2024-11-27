@@ -21,7 +21,7 @@ Follow these steps to install custom sound files in FreePBX:
 5. Click **Apply Changes**.
 
 ## Step 3: Download Sound Files
-1. Download the following ZIP files from the latest release on [GitHub](https://github.com):
+1. Download the following ZIP files from the latest release on [GitHub](https://github.com/babatonga/coqui-tts-freepbx/releases/latest):
    - `core-sounds-XX-vY.Y.Y.zip`
    - `extra-sounds-XX-vY.Y.Y.zip`
    - `freepbx-sounds-XX-vY.Y.Y.zip`
