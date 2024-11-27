@@ -15,8 +15,12 @@ Follow these steps to install custom sound files in FreePBX:
 2. Set the newly added language (e.g., `DE_Custom`) as the **Global Language**.
 3. Under **Download Formats**, select the following:
    - `alaw`
-   - `ulaw`
    - `g722`
+   - `gsm`
+   - `sln16`
+   - `sln48`
+   - `ulaw`
+   - `wav`
 4. Click **Submit** to apply the settings.
 5. Click **Apply Changes**.
 
