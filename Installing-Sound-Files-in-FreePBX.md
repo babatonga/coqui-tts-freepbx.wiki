@@ -34,7 +34,7 @@ Follow these steps to install custom sound files in FreePBX:
 ## Step 4: Upload Sound Files to FreePBX
 1. Connect to your FreePBX server using an SFTP client, such as [WinSCP](https://winscp.net).
 2. Navigate to the directory `/var/lib/asterisk/sounds/de_custom`.
-3. Copy the contents of the extracted folders into this directory.
+3. Open the extracted folders, locate the subfolder containing the actual sound files (e.g. core-sounds-de), and copy its contents into this directory.
    - If prompted with a warning about existing files, choose **Skip** to avoid overwriting files.
 
 ## Step 5: Preserve Existing Custom Recordings
