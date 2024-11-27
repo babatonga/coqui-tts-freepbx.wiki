@@ -1,5 +1,3 @@
-# Installing Sound Files in FreePBX
-
 Follow these steps to install custom sound files in FreePBX:
 
 ## Step 1: Create a Custom Language
